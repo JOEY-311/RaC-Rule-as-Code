@@ -1,0 +1,49 @@
+# Model weights (use HuggingFace Hub instead)
+models/
+*.safetensors
+*.bin
+*.pt
+*.pth
+adapter_model.*
+optimizer.pt
+scheduler.pt
+rng_state.pth
+training_args.bin
+
+# Large output files
+results/extractor/
+results/pipeline_predictions*.jsonl
+output/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+*.egg
+
+# Notebooks checkpoints
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Sensitive
+*.env
+*.key
+api_key*
+
+# Temp eval artifacts
+*.catala_tmp
+tmp_*.catala
+deepseek_*_eval_results/
+deepseek_*_predictions.jsonl

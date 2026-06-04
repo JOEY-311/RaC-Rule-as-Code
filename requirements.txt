@@ -1,0 +1,21 @@
+# Core ML
+torch>=2.2.0
+transformers>=4.40.0
+trl>=0.8.6
+peft>=0.10.0
+accelerate>=0.29.0
+datasets>=2.18.0
+bitsandbytes>=0.43.0
+
+# Evaluation
+sacrebleu>=2.4.0
+bert-score>=0.3.13
+numpy>=1.26.0
+
+# API server
+fastapi>=0.111.0
+uvicorn[standard]>=0.29.0
+python-multipart>=0.0.9
+
+# Utilities
+tqdm>=4.66.0
